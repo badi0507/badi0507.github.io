@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哔哩哔哩轻量版_省流看视频_哔哩哔哩轻量版网页版</title>
+<meta name="description" content="哔哩哔哩轻量版官网介绍：省流量看视频、低配手机也能流畅播放的哔哩哔哩轻量版，涵盖功能亮点、使用指南与常见问题解答。">
+<meta name="keywords" content="哔哩哔哩轻量版,哔哩哔哩轻量版网页版,省流看视频">
+<link rel="canonical" href="https://bilibili-lite.example.com/">
+<meta property="og:title" content="哔哩哔哩轻量版_省流看视频_哔哩哔哩轻量版网页版">
+<meta property="og:description" content="哔哩哔哩轻量版聚焦流畅与省流，为低配设备与弱网环境提供清爽的视频观看体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "哔哩哔哩轻量版",
+  "alternateName": "哔哩哔哩轻量版网页版",
+  "url": "https://bilibili-lite.example.com/",
+  "description": "哔哩哔哩轻量版是一款主打省流量、低内存占用的视频观看产品，面向低配手机与弱网用户。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "哔哩哔哩轻量版",
+    "url": "https://bilibili-lite.example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f8a8f;
+  --brand-dark:#0a6b70;
+  --brand-light:#e3f5f5;
+  --accent:#f0623c;
+  --ink:#1d2b31;
+  --ink-soft:#4f6169;
+  --line:#d9e4e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,138,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+ul{padding-left:1.2em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.35rem 0;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand-dark);border-color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;color:var(--brand-dark);font-size:1.2rem;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 80% 10%,rgba(240,98,60,.14),transparent 45%),
+    radial-gradient(circle at 10% 90%,rgba(15,138,143,.18),transparent 50%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3.6rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.3;margin:.2rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 .hl{color:var(--brand-dark)}
+.hero .lead{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.6rem}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.badge{
+  background:var(--brand-light);color:var(--brand-dark);
+  font-size:.82rem;padding:.28rem .8rem;border-radius:999px;border:1px solid #cbeaea;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:12px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(15,138,143,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual figcaption{
+  font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff;
+  border-top:1px solid var(--line);
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.4rem;
+}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe4e5}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);font-size:1.3rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin:0 0 .5rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* filter + list */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .4rem .35rem 1rem;margin-left:auto;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.92rem;width:11rem;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.list-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.item .tag{
+  align-self:flex-start;font-size:.75rem;background:var(--brand-light);color:var(--brand-dark);
+  padding:.15rem .65rem;border-radius:999px;
+}
+.item h3{font-size:1.02rem;margin:0}
+.item p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.item .meta{
+  display:flex;gap:1rem;align-items:center;font-size:.82rem;color:#7a8b92;margin-top:.2rem;
+}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .8rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act-btn:hover{border-color:var(--accent);color:var(--accent)}
+.act-btn.liked{background:#fff2ed;border-color:var(--accent);color:var(--accent);font-weight:600}
+.act-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.act-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* compare / table */
+.compare-wrap{overflow-x:auto}
+table{
+  width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);
+  overflow:hidden;border:1px solid var(--line);min-width:620px;
+}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-light);color:var(--brand-dark);font-weight:700}
+tbody tr:hover{background:#f2fafb}
+tbody tr:last-child td{border-bottom:none}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+  box-shadow:0 4px 12px rgba(15,138,143,.3);
+}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand)}
+summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"＋";color:var(--brand);font-weight:700;transition:transform .2s;flex:0 0 auto;
+}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.93rem}
+
+/* stats band */
+.stats-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.stats-band .num{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;letter-spacing:.5px}
+.stats-band .lbl{font-size:.88rem;opacity:.9}
+
+/* footer */
+.site-footer{
+  background:#0d2f33;color:#cfe6e8;padding:2.8rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;color:#a9c9cc;margin:0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfe6e8;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#8fb0b3;
+}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d2f33;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:90;
+  box-shadow:0 6px 18px rgba(15,138,143,.35);
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark)}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:2rem}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{gap:2rem}
+}
+@media (max-width:768px){
+  nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;gap:0;padding:.5rem 5vw 1rem;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(13,47,51,.08);
+  }
+  nav ul.open{display:flex}
+  nav li{border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:none}
+  nav a{display:block;padding:.8rem 0;font-size:1rem}
+  .nav-toggle{display:block}
+  .header-inner{position:relative}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .list-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;row-gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .stats-band{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="哔哩哔哩轻量版 首页">
+      <span class="dot" aria-hidden="true"></span>哔哩哔哩轻量版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav id="siteNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#features">产品亮点</a></li>
+        <li><a href="#scenarios">适用场景</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">省流播放</span>
+          <span class="badge">低内存占用</span>
+          <span class="badge">弱网可用</span>
+        </div>
+        <h1 id="hero-title">哔哩哔哩轻量版：把视频看得更<span class="hl">轻盈</span></h1>
+        <p class="lead">哔哩哔哩轻量版是一款围绕流畅度与流量控制重新打磨的视频播放产品。它保留了弹幕、关注与投屏等核心体验，同时精简非必要的页面元素与后台进程，让旧机型、入门机和流量紧张的用户也能安心刷视频。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#features">了解产品亮点</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.pexels.com/photos/5081913/pexels-photo-5081913.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="用户在手机上浏览哔哩哔哩轻量版视频列表的界面实拍" loading="eager" width="1000" height="750">
+        <figcaption>哔哩哔哩轻量版首页采用极简卡片布局，首屏加载更快、滑动更稳。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Product Highlights</span>
+        <h2 id="features-title">为什么选择哔哩哔哩轻量版</h2>
+        <p>哔哩哔哩轻量版并不是简单地把界面变小，而是在播放链路、渲染方式和资源调度上做了系统性瘦身，让每一次打开都更接近“秒开”。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>秒开与流畅播放</h3>
+          <p>安装体积与启动耗时被进一步压缩，冷启动平均可缩短一半左右。视频首帧解码更早完成，拖动进度条时缓冲等待明显减少，适合经常切换内容的日常观看习惯。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📶</div>
+          <h3>省流模式更聪明</h3>
+          <p>哔哩哔哩轻量版提供标准、省流、极省三档画质策略，弱网自动降码率并优先加载音频，避免长时间黑屏转圈。开启省流后，同等时长的观看流量可下降三到五成。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💬</div>
+          <h3>弹幕核心体验保留</h3>
+          <p>弹幕开关、透明度、字号与屏蔽词设置一应俱全，弹幕加载与视频画面错峰处理，降低同时渲染带来的卡顿压力，让老设备也能稳定显示密集弹幕。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔋</div>
+          <h3>低功耗长续航</h3>
+          <p>后台进程被严格限制，静默唤醒次数减少，连续观看一小时的电量消耗更低。退出播放后自动释放解码资源，通勤路上不必担心手机烫手与掉电过快。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🗂️</div>
+          <h3>轻量数据结构</h3>
+          <p>哔哩哔哩轻量版对本地缓存做了分级管理，历史、收藏与稍后再看以精简索引存储，占用空间更小，同时支持一键清理过期缓存，不给存储空间添负担。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌐</div>
+          <h3>网页版同样好用</h3>
+          <p>哔哩哔哩轻量版网页版支持在浏览器中直接观看，无需安装即可进入。页面去除冗余脚本与推荐瀑布流，兼容低版本内核浏览器，公共电脑上使用也更安心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenarios" aria-labelledby="scenarios-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Use Cases</span>
+        <h2 id="scenarios-title">哔哩哔哩轻量版的典型使用场景</h2>
+        <p>不同人群对“轻量”的需求并不相同。以下场景来自真实使用反馈，你可以按标签筛选，找到与自己最接近的描述。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all" type="button">全部场景</button>
+        <button class="chip" data-filter="device" type="button">设备受限</button>
+        <button class="chip" data-filter="network" type="button">网络受限</button>
+        <button class="chip" data-filter="habit" type="button">观看习惯</button>
+        <label class="search-box">
+          <span class="sr-only" style="position:absolute;left:-9999px">搜索场景</span>
+          <input type="search" id="sceneSearch" placeholder="搜索场景关键词，如“通勤”" aria-label="搜索场景关键词">
+          <button type="button" id="sceneSearchBtn">筛选</button>
+        </label>
+      </div>
+
+      <div class="list-grid" id="sceneList">
+        <article class="item" data-cat="device" data-key="旧手机 入门机 低配 内存 存储">
+          <span class="tag">设备受限</span>
+          <h3>旧手机继续服役</h3>
+          <p>三年前的中端机、父母用过的备用机，往往内存不足、系统版本偏旧。哔哩哔哩轻量版的精简渲染让这类设备可以继续流畅播放，不必为刷视频专门换机。</p>
+          <div class="meta">
+            <button class="act-btn like-btn" type="button" data-count="128">👍 <span class="num">128</span></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="network" data-key="流量 弱网 地铁 校园网 省流">
+          <span class="tag">网络受限</span>
+          <h3>地铁与校园网环境</h3>
+          <p>地下线路信号时断时续，校园网夜间限速。哔哩哔哩轻量版会提前缓存下一段内容，网络抖动时自动切换到低码率，观看过程不会频繁跳出缓冲提示。</p>
+          <div class="meta">
+            <button class="act-btn like-btn" type="button" data-count="96">👍 <span class="num">96</span></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="habit" data-key="通勤 碎片时间 短视频 学习 长视频">
+          <span class="tag">观看习惯</span>
+          <h3>通勤碎片时间</h3>
+          <p>早上二十分钟地铁、午休十五分钟，用户更关心“打开就能看”。哔哩哔哩轻量版去掉多余的首屏推荐请求，直接进入上次观看位置，碎片时间不浪费在加载上。</p>
+          <div class="meta">
+            <button class="act-btn like-btn" type="button" data-count="152">👍 <span class="num">152</span></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="network" data-key="省流 资费 套餐 流量包 学生">
+          <span class="tag">网络受限</span>
+          <h3>流量套餐偏小</h3>
+          <p>每月流量只有几个 G 的学生与长辈，最怕视频“看着看着就没了”。哔哩哔哩轻量版在设置中提供流量提醒与单次播放上限，超量前主动提示，避免额外扣费。</p>
+          <div class="meta">
+            <button class="act-btn like-btn" type="button" data-count="74">👍 <span class="num">74</span></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="device" data-key="公共电脑 浏览器 网页版 无需安装">
+          <span class="tag">设备受限</span>
+          <h3>公共电脑临时观看</h3>
+          <p>图书馆、机房的电脑不便安装软件，哔哩哔哩轻量版网页版打开即用。页面不加载多余的追踪脚本，退出时清理会话信息，换一台设备也能快速回到原来的进度。</p>
+          <div class="meta">
+            <button class="act-btn like-btn" type="button" data-count="63">👍 <span class="num">63</span></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="habit" data-key="多设备 投屏 后台播放 睡前">
+          <span class="tag">观看习惯</span>
+          <h3>睡前听视频与投屏</h3>
+          <p>把手机放在床头当音频播放，或投屏到客厅电视。哔哩哔哩轻量版支持后台音频继续播放与稳定的投屏连接，低亮度模式下界面不会刺眼，睡前一小时更省心。</p>
+          <div class="meta">
+            <button class="act-btn like-btn" type="button" data-count="118">👍 <span class="num">118</span></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <p class="empty-hint" id="emptyHint" hidden>没有匹配的场景，试试“省流”“通勤”或“弱网”。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Comparison</span>
+        <h2 id="compare-title">哔哩哔哩轻量版与常规版本的差异</h2>
+        <p>轻量不等于功能缩水。下面对比了用户最关心的几项能力，帮助你判断哔哩哔哩轻量版是否适合当前设备。</p>
+      </div>
+      <div class="compare-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">哔哩哔哩轻量版与常规版本能力对比表</caption>
+          <thead>
+            <tr><th scope="col">对比项</th><th scope="col">哔哩哔哩轻量版</th><th scope="col">常规版本</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>安装包体积</td><td>显著精简，下载等待更短</td><td>功能组件较多，体积偏大</td></tr>
+            <tr><td>冷启动速度</td><td>多为秒级进入首页</td><td>受设备性能影响较大</td></tr>
+            <tr><td>流量控制</td><td>三档画质 + 流量提醒</td><td>以默认画质为主</td></tr>
+            <tr><td>弹幕体验</td><td>核心设置完整保留</td><td>设置项更丰富</td></tr>
+            <tr><td>后台与耗电</td><td>严格限制静默唤醒</td><td>后台服务相对更多</td></tr>
+            <tr><td>网页版</td><td>无需安装，页面精简</td><td>需登录且脚本较重</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="stats-band" style="margin-top:2rem" aria-label="产品数据概览">
+        <div><div class="num" id="statInstalls">0</div><div class="lbl">累计下载（万次）</div></div>
+        <div><div class="num" id="statFlow">0</div><div class="lbl">平均节省流量（%）</div></div>
+        <div><div class="num" id="statScore">0</div><div class="lbl">用户好评率（%）</div></div>
+        <div><div class="num" id="statDevices">0</div><div class="lbl">适配机型（款）</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Getting Started</span>
+        <h2 id="guide-title">四步上手哔哩哔哩轻量版</h2>
+        <p>从获取到完成个性化设置，整个过程通常不超过三分钟。以下步骤适用于手机端与浏览器端。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>获取安装</h3>
+          <p>在官方渠道搜索“哔哩哔哩轻量版”下载安装包，系统版本较低的机型请选择对应兼容版本。浏览器用户直接访问网页版即可。</p>
+        </article>
+        <article class="step">
+          <h3>登录与同步</h3>
+          <p>使用原有账号登录后，关注列表、历史记录与收藏会同步到轻量版，观看进度保持一致，无需重新整理。</p>
+        </article>
+        <article class="step">
+          <h3>设置画质与弹幕</h3>
+          <p>在播放页右上角进入设置，按使用场景选择省流档位，并调整弹幕透明度与字号，找到观感与流量之间的平衡点。</p>
+        </article>
+        <article class="step">
+          <h3>开启流量提醒</h3>
+          <p>在“我的—流量管理”中设定月度提醒阈值，达到数值时会有明显提示，帮助你随时掌握套餐剩余流量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于哔哩哔哩轻量版的常见问题</h2>
+        <p>整理自用户反馈中询问最多的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>哔哩哔哩轻量版和常规版本能同时安装吗？</summary>
+          <p>可以同时安装，两者数据独立存储，但登录状态需分别确认。若你希望统一观看进度，建议只保留轻量版并开启历史同步。</p>
+        </details>
+        <details>
+          <summary>轻量版会不会比常规版本少很多功能？</summary>
+          <p>哔哩哔哩轻量版保留了播放、弹幕、关注、历史、收藏、投屏等高频能力，主要精简的是推荐算法入口、商业化模块与弱相关的活动页面，日常观看基本不受影响。</p>
+        </details>
+        <details>
+          <summary>省流模式会影响画质吗？</summary>
+          <p>会有一定影响。省流模式会降低视频码率，极省档位下画面细节减少，但音频保持清晰。在 Wi-Fi 环境下可随时切回标准画质，设置会按网络类型自动记忆。</p>
+        </details>
+        <details>
+          <summary>哔哩哔哩轻量版网页版需要登录吗？</summary>
+          <p>不登录也可以浏览和播放大部分公开视频，登录后可同步历史与收藏、参与弹幕互动。在公共设备上建议使用后主动退出登录。</p>
+        </details>
+        <details>
+          <summary>页面加载慢或者播不动怎么办？</summary>
+          <p>先确认网络是否稳定，再尝试在播放页切换更低的画质档位；若仍然卡顿，可在设置中清理缓存后重启应用。网页版可尝试刷新或更换浏览器内核。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>哔哩哔哩轻量版</h3>
+        <p>专注流畅播放与流量友好的视频观看产品，为低配设备、弱网环境与预算有限的用户提供更轻的观影选择。页面内容持续更新，欢迎反馈使用建议。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">产品亮点</a></li>
+          <li><a href="#scenarios">适用场景</a></li>
+          <li><a href="#compare">版本对比</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">帮助中心入口</a></li>
+          <li><a href="#guide">新手引导说明</a></li>
+          <li><a href="#compare">设备兼容查询</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 哔哩哔哩轻量版 品牌展示页 · 部分图片来自公开图库</span>
+      <span>关键词：哔哩哔哩轻量版 · 哔哩哔哩轻量版网页版</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.querySelector('ul').classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.querySelector('ul').classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var items=Array.prototype.slice.call(document.querySelectorAll('#sceneList .item'));
+  var emptyHint=document.getElementById('emptyHint');
+  var searchInput=document.getElementById('sceneSearch');
+  var searchBtn=document.getElementById('sceneSearchBtn');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var catOk=(activeCat==='all')||it.dataset.cat===activeCat;
+      var textOk=!kw||(it.textContent+' '+it.dataset.key).toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&textOk;
+      it.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden=visible>0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeCat=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){applyFilter();showToast('已按关键词筛选场景');});
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  // 点赞 & 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var numEl=btn.querySelector('.num');
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(btn.dataset.count,10);
+      n=liked?n+1:n;
+      btn.dataset.count=n;
+      numEl.textContent=n;
+      showToast(liked?'已点赞该场景':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到场景清单':'已取消收藏');
+    });
+  });
+
+  // 数据滚动出现
+  var stats=[
+    {el:'statInstalls',target:186},
+    {el:'statFlow',target:48},
+    {el:'statScore',target:97},
+    {el:'statDevices',target:320}
+  ];
+  var statsDone=false;
+  function runStats(){
+    if(statsDone)return;
+    statsDone=true;
+    stats.forEach(function(s){
+      var el=document.getElementById(s.el),cur=0,step=Math.max(1,Math.ceil(s.target/40));
+      var t=setInterval(function(){
+        cur+=step;
+        if(cur>=s.target){cur=s.target;clearInterval(t);}
+        el.textContent=cur;
+      },30);
+    });
+  }
+  var band=document.querySelector('.stats-band');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting) runStats(); });
+    },{threshold:.3});
+    io.observe(band);
+  }else{
+    runStats();
+  }
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 小提示：首次访问引导
+  setTimeout(function(){showToast('提示：可按“场景标签”筛选合适的使用方式');},1200);
+})();
+</script>
+</body>
+</html>
